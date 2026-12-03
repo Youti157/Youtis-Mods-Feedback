@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a reproducible problem or a crash.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Affected mod
+      options:
+        - Youti's Additions
+        - Youti's Blocks
+        - Youti's Items
+        - Multiple mods
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: List each affected mod and its version if there is more than one.
+    validations:
+      required: true
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      description: Enter the exact version, for example 1.21.1.
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: Mod loader and version
+      description: Enter the loader name and exact version.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include any world settings or other mods needed to reproduce the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Describe what happened and whether it happens every time.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or screenshots
+      description: Attach a relevant log, crash report, or screenshot if available. Remove personal information before posting.

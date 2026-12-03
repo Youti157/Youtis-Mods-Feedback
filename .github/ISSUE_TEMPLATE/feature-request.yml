@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an improvement or a new feature.
+title: "[Suggestion]: "
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Affected mod
+      options:
+        - Youti's Additions
+        - Youti's Blocks
+        - Youti's Items
+        - Multiple mods
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to improve?
+      description: Describe the problem or the situation that prompted the suggestion.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the feature and how it would work in-game.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include an example or any alternatives you considered.
